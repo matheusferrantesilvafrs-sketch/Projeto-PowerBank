@@ -19,7 +19,7 @@ Protótipo experimental de carregamento de uma célula de íons de lítio por en
 - [Problemas e limitações](#problemas-e-limitações)
 - [Recomendações para uma nova versão](#recomendações-para-uma-nova-versão)
 - [Conclusão](#conclusão)
-- [Equipe e referências](#equipe)
+- [Referências técnicas](#referências-técnicas)
 
 ## Objetivo
 
@@ -39,6 +39,17 @@ A montagem foi utilizada para estudar conversão DC-DC, carregamento de baterias
 > Para uma nova montagem didática de baixa potência, recomenda-se um painel menor, com potência inferior a 7 W e tensão de circuito aberto compatível com o circuito regulador, além de monitoramento contínuo da tensão e proteção física contra sobretensão. Potência menor, isoladamente, não garante segurança.
 >
 > **O painel solar destinava-se ao carregamento da célula de lítio, e não à alimentação do ESP32.** O ESP32, seu display e o sensor de temperatura eram alimentados externamente por USB. Não foi demonstrada autonomia energética do sistema completo.
+
+> [!CAUTION]
+> **Reprodução não recomendada — risco de lesões e danos materiais.**
+>
+> Os autores não recomendam a reprodução desta montagem, nem sua utilização conforme a configuração experimental descrita neste repositório. O conteúdo tem finalidade exclusivamente acadêmica, educacional e documental; não constitui manual de montagem, projeto validado ou garantia de segurança.
+>
+> Tanto uma reprodução incorreta quanto uma reprodução fiel à montagem original podem causar curto-circuito, sobretensão, superaquecimento, danos à bateria e aos equipamentos conectados, incêndio, queimaduras e outras lesões pessoais. O funcionamento observado durante os ensaios não elimina esses riscos.
+>
+> Qualquer pessoa que, apesar deste aviso, decida reproduzir, modificar, testar ou utilizar o circuito o fará por sua própria conta e risco. Os autores não assumem responsabilidade por danos materiais, danos a equipamentos, lesões pessoais ou outros prejuízos decorrentes dessas iniciativas de terceiros, na medida permitida pela legislação aplicável.
+>
+> Qualquer desenvolvimento futuro baseado nesta experiência exige avaliação técnica independente por profissional qualificado, revisão do projeto elétrico, dimensionamento dos componentes, proteções adequadas e ensaios de segurança antes de sua utilização. Não se deve interpretar a publicação como aprovação ou incentivo à reprodução.
 
 Não deixe a célula carregando sem supervisão; utilize uma célula de procedência conhecida, proteção adequada, limites de corrente e temperatura do fabricante e uma superfície não inflamável. Interrompa os testes diante de aquecimento anormal, deformação, cheiro, ruído elétrico persistente ou tensão fora dos limites. Não conecte um celular antes de verificar a saída com carga de teste. O monitoramento por software não substitui proteções elétricas independentes.
 
@@ -346,19 +357,6 @@ O desenvolvimento, no entanto, apresentou problemas de sobretensão, baixa dispo
 
 O resultado mais importante foi demonstrar a viabilidade básica da proposta nas condições de teste e compreender as dificuldades envolvidas na integração desses subsistemas. Não se afirma que o produto seja eficiente, autônomo, seguro para uso cotidiano ou pronto para fabricação. Uma nova versão exigiria revisão do condicionamento solar, das proteções, da instrumentação e da saída USB.
 
-## Equipe
-
-Projeto desenvolvido por:
-
-- Matheus Ferrante Silva
-- Rafael CasaNova
-- Samuel Saldanha
-- João Silva
-
-**Professor orientador:** Rogério Issamu Yamamoto.
-
-**Instituição:** Universidade Presbiteriana Mackenzie — Engenharia da Computação.
-
 ## Referências técnicas
 
 - [NanJing Top Power ASIC — TP4056, datasheet](https://cdn.sparkfun.com/datasheets/Prototyping/TP4056.pdf). Verificar o fabricante e a revisão do componente efetivamente utilizado; variantes podem ter limites diferentes.
@@ -372,4 +370,4 @@ Projeto desenvolvido por:
 
 ---
 
-*Documentação histórica de um protótipo acadêmico. Os dados não confirmados estão explicitamente identificados; os circuitos e algoritmos experimentais não devem ser utilizados como referência de segurança ou especificação de produto.*
+*Documentação histórica de um protótipo acadêmico. Os dados não confirmados estão explicitamente identificados; os circuitos e algoritmos experimentais não devem ser utilizados como referência de segurança ou especificação de produto. Os autores não recomendam a reprodução da montagem. Consulte os [avisos importantes](#avisos-importantes) sobre riscos e responsabilidade.*
